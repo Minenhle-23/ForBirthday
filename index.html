@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- BACKGROUND MUSIC -->
+    <audio autoplay loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- FLOATING HEARTS -->
+    <div class="hearts"></div>
+
+    <!-- PAGE 1 -->
+    <section id="page1" class="page active">
+
+        <h1>
+            🎉 Happy Birthday My Love ❤️
+        </h1>
+
+        <p>
+            I made something special just for you ✨
+        </p>
+
+        <button onclick="nextPage(1,2)">
+            Click To Begin 💖
+        </button>
+
+    </section>
+
+    <!-- PAGE 2 -->
+    <section id="page2" class="page">
+
+        <div class="card">
+
+            <h2>💌 A Message For You</h2>
+
+          <p>
+
+              Crhandua sammi majobe wammi🫀🫀♥️
+              Jobe Lammi elihle🫀🫀🥹
+              Cthandua senhliziyo yammi💝💘💕❣️
+              Themba lammi❣️
+              LOML❤️❣️🫀
+              Mkami❣️❤️
+              Maqondana wammi❣️🫀
+
+             <br><br>
+
+             Happy Birthdaaaaayyyy 😊❤️🥳🥳🥳🥳🥳🥳🥳🥹🥹🥹🥳
+             Cthandua sammi❤️🥹
+
+             <br><br>
+
+             Ngiyakuthanda kakhulu ❤️🥹🫀🫀
+             and ngikufisela konker okuhle.
+             May you enjoy your great day🥹❤️🫀
+
+             <br><br>
+
+             Sengathi Unkulunkulu engangigcinela wea❤️🫀
+             sengakhuluma uhloniphe umhlaba🫀❤️
+             and may you achieve every dream you have bambo lwami❤️🫀🥹
+
+               <br><br>
+
+              Impilo yize ingeke ibe lula nohamba nalo lunezinqinamba eziningi,
+              I will be by your side🫀🥹❤️
+
+              <br><br>
+
+              Ngiyakuthanda kakhulu cthandua sammi❤️🥹🫀
+
+               <br><br>
+
+              Happy belated Birthdaaaaayyyy muntu wami❤️🫀
+
+               <br><br>
+
+              Ngiyakuthanda mama🫀❤️ kakhulu 🫀
+
+              May you have a beautiful day ❤️🥹
+              olufana nawe❤️🫀
+
+               <br><br>
+
+              Even though I miss you,
+              I wish I could physically celebrate this day nawe,
+              but the distance is keeping us apart —
+              not for long❤️
+
+               <br><br>
+
+               Jobe kamatshana 🫀🫀
+               my future wife,
+               may you have a beautiful day❤️🥳🥳🥳
+
+              <br><br>
+
+               I love you❤️
+
+          </p>
+
+            <button onclick="nextPage(2,3)">
+                Next Surprise 🎁
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- PAGE 3 -->
+    <section id="page3" class="page">
+
+        <div class="card">
+
+            <h2>🎤 Listen To This</h2>
+
+            <audio controls>
+
+                <source src="voice/MyLove.mp4"
+                        type="audio/mpeg">
+
+            </audio>
+
+            <br><br>
+
+            <button onclick="nextPage(3,4)">
+                One More Thing 👀
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- PAGE 4 -->
+    <section id="page4" class="page">
+
+        <h2>🎥 Your Birthday Surprises</h2>
+
+        <div class="video-container">
+
+            <video controls>
+                <source src="videos/video1.mp4"
+                        type="video/mp4">
+            </video>
+
+            <video controls>
+                <source src="videos/video2.mp4"
+                        type="video/mp4">
+            </video>
+
+            
+        </div>
+
+        <button onclick="nextPage(4,5)">
+            Final Surprise ❤️
+        </button>
+
+    </section>
+
+    <!-- PAGE 5 -->
+    <!-- PAGE 5 -->
+<section id="page5" class="page final-page">
+
+    <div class="final-overlay">
+
+        <h1 class="final-title">
+            ❤️ Happy Birthday My Love ❤️
+        </h1>
+
+        <p class="final-message">
+
+            No matter how many kilometers separate us,
+            you will always have my heart 💖
+            <br><br>
+
+            Thank you for being part of my life,
+            for loving me,
+            supporting me,
+            and making ordinary days feel special ✨
+            <br><br>
+
+            I wish I could be there with you today,
+            but until then,
+            I hope this little surprise reminds you
+            how deeply loved you are 🌸
+            <br><br>
+
+            You are my favorite person,
+            my safe place,
+            and my happiness ❤️
+            <br><br>
+
+            Happy Birthday beautiful 🎂✨
+
+        </p>
+
+        <h2 id="countdown"></h2>
+
+        <div class="final-heart">
+            💖
+        </div>
+
+    </div>
+
+    <canvas id="confetti"></canvas>
+
+</section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
