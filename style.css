@@ -27,12 +27,15 @@ body {
 
     flex-direction: column;
 
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
 
     text-align: center;
 
     padding: 20px;
+
+    padding-top: 120px;
+    padding-bottom: 80px;
 
     box-sizing: border-box;
 
@@ -42,6 +45,7 @@ body {
 }
 
 .active {
+
     display: flex;
 }
 
@@ -239,10 +243,12 @@ p {
 @keyframes slowZoom {
 
     from {
+
         background-size: 100%;
     }
 
     to {
+
         background-size: 110%;
     }
 }
@@ -299,14 +305,17 @@ p {
 @keyframes pulse {
 
     0% {
+
         transform: scale(1);
     }
 
     50% {
+
         transform: scale(1.2);
     }
 
     100% {
+
         transform: scale(1);
     }
 }
@@ -335,6 +344,12 @@ p {
     body {
 
         overflow-y: auto;
+    }
+
+    .page {
+
+        padding-top: 100px;
+        padding-bottom: 60px;
     }
 
     h1 {
